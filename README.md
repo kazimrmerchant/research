@@ -8,6 +8,7 @@ This is a notebook, not a product. Entries are dated and short. I would rather b
 
 | Date | Note |
 |------|------|
+| 2026-08-22 | [Same tokens, different DNA: source-faithful redesign](notes/2026-08-22-source-faithful-redesign.md) |
 | 2026-08-12 | [Local-first MCP: the core loop should not need an API key](notes/2026-08-12-local-first-mcp.md) |
 | 2026-08-12 | [Citations vs invention](notes/2026-08-12-citations-vs-invention.md) |
 
@@ -25,8 +26,9 @@ If a note grows into a tool, it leaves this repo and gets its own README, licens
 
 ## Related
 
-- Profile: [github.com/kazimrmerchant](https://github.com/kazimrmerchant)
-- Flagship: [book-guide-mcp](https://github.com/kazimrmerchant/book-guide-mcp)
+- Profile: [github.com/Kayforkind](https://github.com/Kayforkind)
+- Flagship: [reimagine-it](https://github.com/Kayforkind/reimagine-it)
+- Also: [book-guide-mcp](https://github.com/Kayforkind/book-guide-mcp)
 
 ## License
 
